@@ -15,6 +15,11 @@
 		516B83182FDAB8630058C892 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 516B83072FDAB8630058C892 /* LaunchScreen.storyboard */; };
 		516B83192FDAB8630058C892 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 516B83092FDAB8630058C892 /* Main.storyboard */; };
 		516B831E2FDAB9940058C892 /* UserListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516B831D2FDAB9740058C892 /* UserListViewModel.swift */; };
+		516B839D2FDAC8CF0058C892 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516B839C2FDAC8C40058C892 /* APIService.swift */; };
+		516B839F2FDAC8E10058C892 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516B839E2FDAC8E10058C892 /* NetworkError.swift */; };
+		516B83A12FDAC9C70058C892 /* UserTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516B83A02FDAC9C70058C892 /* UserTableViewCell.swift */; };
+		516B83A52FDAD4120058C892 /* UserDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516B83A42FDAD4120058C892 /* UserDetailViewController.swift */; };
+		516B83A72FDAD9C00058C892 /* UserDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516B83A62FDAD9BF0058C892 /* UserDetailViewModel.swift */; };
 		51E212E82FDAB10E0061B98C /* Readme.md in Resources */ = {isa = PBXBuildFile; fileRef = 51E212E72FDAB1050061B98C /* Readme.md */; };
 /* End PBXBuildFile section */
 
@@ -28,6 +33,11 @@
 		516B830A2FDAB8630058C892 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		516B830E2FDAB8630058C892 /* UserListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListViewController.swift; sourceTree = "<group>"; };
 		516B831D2FDAB9740058C892 /* UserListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListViewModel.swift; sourceTree = "<group>"; };
+		516B839C2FDAC8C40058C892 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		516B839E2FDAC8E10058C892 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
+		516B83A02FDAC9C70058C892 /* UserTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserTableViewCell.swift; sourceTree = "<group>"; };
+		516B83A42FDAD4120058C892 /* UserDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDetailViewController.swift; sourceTree = "<group>"; };
+		516B83A62FDAD9BF0058C892 /* UserDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDetailViewModel.swift; sourceTree = "<group>"; };
 		51E212CD2FDAB0760061B98C /* UserDirectory.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UserDirectory.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		51E212E72FDAB1050061B98C /* Readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Readme.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -67,6 +77,7 @@
 		516B830C2FDAB8630058C892 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				516B839C2FDAC8C40058C892 /* APIService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -74,6 +85,7 @@
 		516B830D2FDAB8630058C892 /* Utilities */ = {
 			isa = PBXGroup;
 			children = (
+				516B839E2FDAC8E10058C892 /* NetworkError.swift */,
 			);
 			path = Utilities;
 			sourceTree = "<group>";
@@ -83,6 +95,7 @@
 			children = (
 				516B831A2FDAB8680058C892 /* Cell */,
 				516B830E2FDAB8630058C892 /* UserListViewController.swift */,
+				516B83A42FDAD4120058C892 /* UserDetailViewController.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -90,6 +103,7 @@
 		516B83102FDAB8630058C892 /* ViewModel */ = {
 			isa = PBXGroup;
 			children = (
+				516B83A62FDAD9BF0058C892 /* UserDetailViewModel.swift */,
 				516B831D2FDAB9740058C892 /* UserListViewModel.swift */,
 			);
 			path = ViewModel;
@@ -111,6 +125,7 @@
 		516B831A2FDAB8680058C892 /* Cell */ = {
 			isa = PBXGroup;
 			children = (
+				516B83A02FDAC9C70058C892 /* UserTableViewCell.swift */,
 			);
 			path = Cell;
 			sourceTree = "<group>";
@@ -209,9 +224,14 @@
 			files = (
 				516B83122FDAB8630058C892 /* UserDirectoryModel.swift in Sources */,
 				516B831E2FDAB9940058C892 /* UserListViewModel.swift in Sources */,
+				516B83A72FDAD9C00058C892 /* UserDetailViewModel.swift in Sources */,
+				516B83A52FDAD4120058C892 /* UserDetailViewController.swift in Sources */,
 				516B83132FDAB8630058C892 /* AppDelegate.swift in Sources */,
 				516B83142FDAB8630058C892 /* SceneDelegate.swift in Sources */,
+				516B83A12FDAC9C70058C892 /* UserTableViewCell.swift in Sources */,
+				516B839D2FDAC8CF0058C892 /* APIService.swift in Sources */,
 				516B83152FDAB8630058C892 /* UserListViewController.swift in Sources */,
+				516B839F2FDAC8E10058C892 /* NetworkError.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

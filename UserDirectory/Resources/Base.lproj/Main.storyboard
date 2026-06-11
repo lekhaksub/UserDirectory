@@ -2,6 +2,7 @@
 <document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="rG5-2y-hUT">
     <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
+        <deployment identifier="iOS"/>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
@@ -17,21 +18,52 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="Ihe-kf-zxb">
-                                <rect key="frame" x="0.0" y="172" width="393" height="680"/>
+                                <rect key="frame" x="0.0" y="224.66666666666671" width="393" height="627.33333333333337"/>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                             </tableView>
+                            <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="rtf-R2-adH">
+                                <rect key="frame" x="178" y="407.66666666666669" width="37" height="37"/>
+                                <color key="color" systemColor="systemTealColor"/>
+                            </activityIndicatorView>
+                            <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Error Message" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4jU-Wt-Dp0">
+                                <rect key="frame" x="32" y="416" width="329" height="20.333333333333314"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="W0W-qP-iaq">
+                                <rect key="frame" x="156.66666666666666" y="448.33333333333331" width="80" height="41"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="80" id="9jR-RH-WhZ"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="Retry"/>
+                                <connections>
+                                    <action selector="retryButtonClicked:" destination="BYZ-38-t0r" eventType="touchUpInside" id="8BJ-bS-gKY"/>
+                                </connections>
+                            </button>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
+                            <constraint firstItem="4jU-Wt-Dp0" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="5T6-Kk-iCS"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Ihe-kf-zxb" secondAttribute="trailing" id="630-t8-fny"/>
+                            <constraint firstItem="rtf-R2-adH" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="9UN-EP-sCd"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="4jU-Wt-Dp0" secondAttribute="trailing" constant="32" id="DEv-Z4-KEn"/>
                             <constraint firstAttribute="bottom" secondItem="Ihe-kf-zxb" secondAttribute="bottom" id="GPl-ai-6ek"/>
+                            <constraint firstItem="rtf-R2-adH" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="VjF-Rk-t7g"/>
                             <constraint firstItem="Ihe-kf-zxb" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="Yu5-rq-cgE"/>
+                            <constraint firstItem="W0W-qP-iaq" firstAttribute="top" secondItem="4jU-Wt-Dp0" secondAttribute="bottom" constant="12" id="aiD-Y2-QLN"/>
                             <constraint firstItem="Ihe-kf-zxb" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="b7Y-V4-ZUZ"/>
+                            <constraint firstItem="W0W-qP-iaq" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="cVM-r7-iLa"/>
+                            <constraint firstItem="4jU-Wt-Dp0" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="32" id="zMH-cG-kEy"/>
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="L5E-OG-hgM"/>
                     <connections>
+                        <outlet property="activityIndicator" destination="rtf-R2-adH" id="P7w-5c-vDD"/>
+                        <outlet property="messageLabel" destination="4jU-Wt-Dp0" id="nWp-U6-Te1"/>
+                        <outlet property="retryButton" destination="W0W-qP-iaq" id="zu7-4b-Ner"/>
                         <outlet property="tableView" destination="Ihe-kf-zxb" id="v1X-SB-A5f"/>
                     </connections>
                 </viewController>
@@ -39,13 +71,28 @@
             </objects>
             <point key="canvasLocation" x="927.48091603053433" y="110.56338028169014"/>
         </scene>
+        <!--User Detail View Controller-->
+        <scene sceneID="KRQ-Yz-gVA">
+            <objects>
+                <viewController storyboardIdentifier="UserDetailViewController" id="Z73-cN-GIB" customClass="UserDetailViewController" customModule="UserDirectory" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="HeS-ef-Xv0">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="WfY-Lg-rda"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="5eO-HF-5Kf" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1810" y="111"/>
+        </scene>
         <!--Navigation Controller-->
         <scene sceneID="vNN-P3-Jmf">
             <objects>
                 <navigationController automaticallyAdjustsScrollViewInsets="NO" id="rG5-2y-hUT" sceneMemberID="viewController">
                     <toolbarItems/>
-                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Oyx-gT-jNx">
-                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="Oyx-gT-jNx">
+                        <rect key="frame" x="0.0" y="117.99999999999999" width="393" height="106.66666666666664"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <nil name="viewControllers"/>
@@ -59,8 +106,14 @@
         </scene>
     </scenes>
     <resources>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemTealColor">
+            <color red="0.0" green="0.76470588235294112" blue="0.81568627450980391" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
     </resources>
 </document>
