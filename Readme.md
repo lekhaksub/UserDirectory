@@ -45,3 +45,4 @@ UserDirectory/
 - No pagination — the API returns a fixed small set of users (10), so the full list is loaded at once.
 - No unit/UI test target is currently included in the project.
 - Unable to provide IPA file as it needs apple developer program enrolled account to create the IPA file.
+- Screen recording included in the repository for reference.
