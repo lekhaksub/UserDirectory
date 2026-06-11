@@ -6,30 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		516B83122FDAB8630058C892 /* UserDirectoryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516B83012FDAB8630058C892 /* UserDirectoryModel.swift */; };
+		516B83132FDAB8630058C892 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516B83032FDAB8630058C892 /* AppDelegate.swift */; };
+		516B83142FDAB8630058C892 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516B830A2FDAB8630058C892 /* SceneDelegate.swift */; };
+		516B83152FDAB8630058C892 /* UserListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516B830E2FDAB8630058C892 /* UserListViewController.swift */; };
+		516B83162FDAB8630058C892 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 516B83042FDAB8630058C892 /* Assets.xcassets */; };
+		516B83182FDAB8630058C892 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 516B83072FDAB8630058C892 /* LaunchScreen.storyboard */; };
+		516B83192FDAB8630058C892 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 516B83092FDAB8630058C892 /* Main.storyboard */; };
+		516B831E2FDAB9940058C892 /* UserListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516B831D2FDAB9740058C892 /* UserListViewModel.swift */; };
+		51E212E82FDAB10E0061B98C /* Readme.md in Resources */ = {isa = PBXBuildFile; fileRef = 51E212E72FDAB1050061B98C /* Readme.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		516B83012FDAB8630058C892 /* UserDirectoryModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDirectoryModel.swift; sourceTree = "<group>"; };
+		516B83032FDAB8630058C892 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		516B83042FDAB8630058C892 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		516B83052FDAB8630058C892 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		516B83062FDAB8630058C892 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		516B83082FDAB8630058C892 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		516B830A2FDAB8630058C892 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		516B830E2FDAB8630058C892 /* UserListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListViewController.swift; sourceTree = "<group>"; };
+		516B831D2FDAB9740058C892 /* UserListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListViewModel.swift; sourceTree = "<group>"; };
 		51E212CD2FDAB0760061B98C /* UserDirectory.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UserDirectory.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		51E212E72FDAB1050061B98C /* Readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Readme.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		51E212DF2FDAB0780061B98C /* Exceptions for "UserDirectory" folder in "UserDirectory" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 51E212CC2FDAB0760061B98C /* UserDirectory */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		51E212CF2FDAB0760061B98C /* UserDirectory */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				51E212DF2FDAB0780061B98C /* Exceptions for "UserDirectory" folder in "UserDirectory" target */,
-			);
-			path = UserDirectory;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		51E212CA2FDAB0760061B98C /* Frameworks */ = {
@@ -42,10 +43,83 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		516B83022FDAB8630058C892 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				516B83012FDAB8630058C892 /* UserDirectoryModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		516B830B2FDAB8630058C892 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				516B83032FDAB8630058C892 /* AppDelegate.swift */,
+				516B83042FDAB8630058C892 /* Assets.xcassets */,
+				516B83052FDAB8630058C892 /* Info.plist */,
+				516B83072FDAB8630058C892 /* LaunchScreen.storyboard */,
+				516B83092FDAB8630058C892 /* Main.storyboard */,
+				516B830A2FDAB8630058C892 /* SceneDelegate.swift */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		516B830C2FDAB8630058C892 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		516B830D2FDAB8630058C892 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		516B830F2FDAB8630058C892 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				516B831A2FDAB8680058C892 /* Cell */,
+				516B830E2FDAB8630058C892 /* UserListViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		516B83102FDAB8630058C892 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				516B831D2FDAB9740058C892 /* UserListViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		516B83112FDAB8630058C892 /* UserDirectory */ = {
+			isa = PBXGroup;
+			children = (
+				516B83022FDAB8630058C892 /* Model */,
+				516B830B2FDAB8630058C892 /* Resources */,
+				516B830C2FDAB8630058C892 /* Services */,
+				516B830D2FDAB8630058C892 /* Utilities */,
+				516B830F2FDAB8630058C892 /* View */,
+				516B83102FDAB8630058C892 /* ViewModel */,
+			);
+			path = UserDirectory;
+			sourceTree = "<group>";
+		};
+		516B831A2FDAB8680058C892 /* Cell */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Cell;
+			sourceTree = "<group>";
+		};
 		51E212C42FDAB0760061B98C = {
 			isa = PBXGroup;
 			children = (
-				51E212CF2FDAB0760061B98C /* UserDirectory */,
+				51E212E72FDAB1050061B98C /* Readme.md */,
+				516B83112FDAB8630058C892 /* UserDirectory */,
 				51E212CE2FDAB0760061B98C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -72,9 +146,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				51E212CF2FDAB0760061B98C /* UserDirectory */,
 			);
 			name = UserDirectory;
 			packageProductDependencies = (
@@ -122,6 +193,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				516B83162FDAB8630058C892 /* Assets.xcassets in Resources */,
+				516B83182FDAB8630058C892 /* LaunchScreen.storyboard in Resources */,
+				516B83192FDAB8630058C892 /* Main.storyboard in Resources */,
+				51E212E82FDAB10E0061B98C /* Readme.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,10 +207,34 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				516B83122FDAB8630058C892 /* UserDirectoryModel.swift in Sources */,
+				516B831E2FDAB9940058C892 /* UserListViewModel.swift in Sources */,
+				516B83132FDAB8630058C892 /* AppDelegate.swift in Sources */,
+				516B83142FDAB8630058C892 /* SceneDelegate.swift in Sources */,
+				516B83152FDAB8630058C892 /* UserListViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		516B83072FDAB8630058C892 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				516B83062FDAB8630058C892 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		516B83092FDAB8630058C892 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				516B83082FDAB8630058C892 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		51E212E12FDAB0780061B98C /* Debug */ = {
@@ -147,12 +246,13 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 5YYRM2HX2Q;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = UserDirectory/Info.plist;
+				INFOPLIST_FILE = UserDirectory/Resources/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -179,12 +279,13 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 5YYRM2HX2Q;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = UserDirectory/Info.plist;
+				INFOPLIST_FILE = UserDirectory/Resources/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
